@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pubsign"
+version = "0.2.1"
+description = "Reference Python checker for Public Sign (_pubsign) v1 DNS-anchored HTTP Message Signatures."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["pubsign", "rfc9421", "rfc9530", "ed25519", "dns", "well-known"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security :: Cryptography",
+]
+
+[project.optional-dependencies]
+crypto = ["cryptography>=41.0.0"]
+
+[project.urls]
+Homepage = "https://pubsign.org/"
+Documentation = "https://docs.pubsign.org/"
+Repository = "https://github.com/pubsign/pubsign"
+Specification = "https://datatracker.ietf.org/doc/draft-heggie-pubsign/"
+Security = "https://pubsign.org/.well-known/security.txt"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pubsign*"]
