@@ -6,7 +6,7 @@ Public Sign binds a single DNS TXT record at `_pubsign.<domain>` to an HTTPS JWK
 
 - **Documentation:** [docs.pubsign.org](https://docs.pubsign.org/)
 - **Live Checker & Conformance:** [pubsign.org](https://pubsign.org/)
-- **Internet-Draft:** [`draft-heggie-pubsign-00`](https://datatracker.ietf.org/doc/draft-heggie-pubsign/)
+- **Internet-Draft:** [`draft-heggie-pubsign-01`](https://datatracker.ietf.org/doc/draft-heggie-pubsign/)
 - **Companion Specification:** [SPEC.md](https://github.com/pubsign/pubsign/blob/main/SPEC.md)
 - **Conformance:** Passes all 10/10 Golden Conformance Vectors (`POS-01`..`POS-02`, `NEG-01`..`NEG-08`, including IDNA2008 Punycode homograph protection)
 - **Dual License:** Reference code is licensed under [Apache-2.0](https://github.com/pubsign/pubsign/blob/main/LICENSE-CODE); specification and conformance vectors are dedicated to the public domain under [CC0-1.0](https://github.com/pubsign/pubsign/blob/main/LICENSE-SPEC).
