@@ -28,8 +28,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run conformance tests before build
-        run: python3 -m unittest discover -s tests
+      - name: Install hash-pinned cryptography backend and run conformance tests
+        run: |
+          python3 -m pip install --no-cache-dir --require-hashes -r .github/requirements-ci.txt
+          python3 -m unittest discover -s tests
 
       - name: Build sdist and wheel
         run: |
